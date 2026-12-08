@@ -1,160 +1,160 @@
 [[Blosc2]]
 arch = "aarch64"
-git-tree-sha1 = "8138670c59cbb7a332f413244c79846152b52541"
+git-tree-sha1 = "2099d00fad636a44fa80a0909fdd74802122ff87"
 os = "macos"
 
     [[Blosc2.download]]
-    sha256 = "1eb39033b83b328d6ba96897e66c9cabf77f16f814389a37e3a9e6eed2ea600e"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "0a09b3acb57ae51c6e846ac55d6e6f6baf15756a3c535712f7228b69f3c92fe5"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.aarch64-apple-darwin.tar.gz"
 [[Blosc2]]
 arch = "aarch64"
-git-tree-sha1 = "f66250aa91ffd6d35dde854d6cf98d0503f70c4b"
+git-tree-sha1 = "8cc33633e6394a16a8e3f08ea1bb6f089bed7742"
 libc = "glibc"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "79c65f2d0d1c12d4e76a80441688826b943f65a918ae255aa327d5c7eb83cdbd"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "71410de7f4062f226228ecf5f7c176f87705b6aa3a52791dca9d4462d9a3ea8f"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.aarch64-linux-gnu.tar.gz"
 [[Blosc2]]
 arch = "aarch64"
-git-tree-sha1 = "f39980a007b7f0085b632fe13a37c25d9dba7844"
+git-tree-sha1 = "76b077aee7ac238acf208e962d596363cafb152e"
 libc = "musl"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "cd6b9c12e022c6cdaf3c45c3b1baa11cbc134de37eae1aaf111684d065a833bd"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.aarch64-linux-musl.tar.gz"
+    sha256 = "ab05636d87e900ec9f5dbd3f6687daee4719733cde34c0adf729ecbcc06b7b1f"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.aarch64-linux-musl.tar.gz"
 [[Blosc2]]
 arch = "aarch64"
-git-tree-sha1 = "05ebcb98d580ae8bb9abe80cc944e2e57dc2f946"
+git-tree-sha1 = "feb467990ad63a1abedd4b9a5c8a23cfd7b629c7"
 os = "freebsd"
 
     [[Blosc2.download]]
-    sha256 = "e7661e0255d42503c00717dcc6f372d5ad5e04c840468f97df416fa1e4c17b77"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "fbb54abfbf8a8690bdb76dc903e0a3063810911a37c29baf2ca69d168376c33c"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.aarch64-unknown-freebsd.tar.gz"
 [[Blosc2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "8ef95301e7b2c29ad178b9c1f6a5a3996a2532b8"
+git-tree-sha1 = "307069717208877ee6e9dc4ee63e0137d43beeac"
 libc = "glibc"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "6e9277041507da761f455f3f0d8b144e7d75a66abbf40a1fac42e7ccdeea2b07"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "9db22162332cb10a07e8b3fb9b10f63a52676c8c8b89de748520644c463af9da"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.armv6l-linux-gnueabihf.tar.gz"
 [[Blosc2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "128e2eac936610692bedb704a29f936c5e999c16"
+git-tree-sha1 = "22e73a67521b3dea5425e47f9c83262a7383fc84"
 libc = "musl"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "473efacd6ef043ad44532add9373681143d08fbf16cf735cd194f6df78e05759"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "76fba71c9f5bb9312024170fd092de63c6d34db6de0dc1e27a68da5b90bb1e26"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.armv6l-linux-musleabihf.tar.gz"
 [[Blosc2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "7c9ca32ba69043aa4c79d3c1e1d23477825fedc3"
+git-tree-sha1 = "2a8162c5433f9edd5c119e057dd039881135dc1b"
 libc = "glibc"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "4a3d0040fc84537ae22ea19bf9bb700fb9c5bdf79fab848e20fd76d78da019f3"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "be89a9431aba186a8f4e3d91ed7e1470de60cecc138b46b31a9600fbc5596c30"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.armv7l-linux-gnueabihf.tar.gz"
 [[Blosc2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "533b247c08c6d4f6a2bc2c3858ea0829284bbbea"
+git-tree-sha1 = "cb70670815de23d46a0fb1cd7ee195a67525b743"
 libc = "musl"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "af6455cee33c7c5731f013c21f4b6b26e37bfc599e1265af279dee8c5345ef30"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "619bb735c8a6d99868f54c0d0d5436b8d4fbc1b6970f81b009b3c9f8b2e91667"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.armv7l-linux-musleabihf.tar.gz"
 [[Blosc2]]
 arch = "i686"
-git-tree-sha1 = "832aacb94a4007d8293ecf1b138909af7e2e6ffc"
+git-tree-sha1 = "e838891f3cd5a2fd65e1f698e1edd1586f53ab08"
 libc = "glibc"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "9af96e23b6f985622a7bb2fcc0641a778f99e66a5d0e3fa3f04395930ab03c60"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.i686-linux-gnu.tar.gz"
+    sha256 = "db41cbc5cb09fffcbeff21035b56b28c121e6696f5263329daca9c3ee1218885"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.i686-linux-gnu.tar.gz"
 [[Blosc2]]
 arch = "i686"
-git-tree-sha1 = "6f8d530bf22d1cc31de5d199e35070ca30e08101"
+git-tree-sha1 = "e0b27176fa8e2786c78151f2e932b459b57af55f"
 libc = "musl"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "34583176c69d95192e79e43511b8a6cfa118990889a374173fa67c60290e12ff"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.i686-linux-musl.tar.gz"
+    sha256 = "dcfc653a29373d40f800612ee2e4c1f7429f437a697ff605be3b0cb98c1f3724"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.i686-linux-musl.tar.gz"
 [[Blosc2]]
 arch = "i686"
-git-tree-sha1 = "52d5f385ec6b5f7d9d8663773bd5da2665aa18e4"
+git-tree-sha1 = "004f8f3b98fc30ff7a59aa0da1517d4767e5c2b8"
 os = "windows"
 
     [[Blosc2.download]]
-    sha256 = "0d66aebdab1ea119b6901d11c344ee84555714132285d0cec8ed4109e9aebcd3"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.i686-w64-mingw32.tar.gz"
+    sha256 = "819ddcb5c578b784ba9f82acd591e9cfded3d9a97b58712b9b7bfc85570c4d07"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.i686-w64-mingw32.tar.gz"
 [[Blosc2]]
 arch = "powerpc64le"
-git-tree-sha1 = "23e9591ba2b572039b6f5d6608ac4c2987cf907c"
+git-tree-sha1 = "0432db5c0c22383676ad8e499d65c56ac4eb2a47"
 libc = "glibc"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "f860e052efb5c9df7facb3d50740b4cb786610268eea3abddc5496cf34e908e0"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "c78c62ad6ac3ef94bbadf42b7e9a9dae261d34a1749f48dbeb4a368d40b7dbf7"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.powerpc64le-linux-gnu.tar.gz"
 [[Blosc2]]
 arch = "riscv64"
-git-tree-sha1 = "f32a2f10f6e68df66b890383d8dd7fa19a3bc187"
+git-tree-sha1 = "676b611c496a9def68b8b14a5943038006ffc33f"
 libc = "glibc"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "233a80dc12d28782225409948853b530904a089f47f78d7e22e2df995be5f436"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "54191218abc41243ea3f2bcbfd1ce2d6eabd84d3d1384c5110a2cd12fc13db32"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.riscv64-linux-gnu.tar.gz"
 [[Blosc2]]
 arch = "x86_64"
-git-tree-sha1 = "2a2d8065f9577ad4673a172153baa687434e819b"
+git-tree-sha1 = "dcc85e8e29712f7156795e442d03b4735ff16252"
 os = "macos"
 
     [[Blosc2.download]]
-    sha256 = "b330357c9404ecee53a267c7a92135b155fee5a689daeda6d1b05f51f971ce88"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "521afd27e821a63e99aab5da316111b118cbeac8da2f5d0c40b4a4ec6c199b3e"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.x86_64-apple-darwin.tar.gz"
 [[Blosc2]]
 arch = "x86_64"
-git-tree-sha1 = "6efe49bc563d43304e7c6c812679b2f6311e655e"
+git-tree-sha1 = "6718590ff4a0b14442388ddc496573fafba76f75"
 libc = "glibc"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "f45f55edaf7851eca0ed466837407534153dbaeec3e47cac5a450508f4f5c121"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "c6e4f5cde50b29e279a0c8974d3bfd2a66d173d02e634530ae1e0f7fd3be3a23"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.x86_64-linux-gnu.tar.gz"
 [[Blosc2]]
 arch = "x86_64"
-git-tree-sha1 = "ab6d7689f4ff7182705f2fac8d9039947d38cfe1"
+git-tree-sha1 = "969ec04066673127315a5def9cfbae43ab0da9ac"
 libc = "musl"
 os = "linux"
 
     [[Blosc2.download]]
-    sha256 = "c1d15c9b63fa5d6542f873be40808031c53d482ac1161b7e0269d1581dd8cf0c"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.x86_64-linux-musl.tar.gz"
+    sha256 = "ed3b90133dfab5bae8f118db00c49276f1f656f0792f2fc5b65e3157f9529ba5"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.x86_64-linux-musl.tar.gz"
 [[Blosc2]]
 arch = "x86_64"
-git-tree-sha1 = "513a97814da63eb653ee86582d02b7d9c4acae74"
+git-tree-sha1 = "87b70b3afcf0fbaba722f025db7c2a211fcc15df"
 os = "freebsd"
 
     [[Blosc2.download]]
-    sha256 = "2d766453d3c2dca01809e511231337a9a0fc4038bc1e09002ca0348d4f7d7df8"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "909194302210529cb009b4e680e3a6a32e29516ae2034ed5dc0dc652550be7ad"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.x86_64-unknown-freebsd.tar.gz"
 [[Blosc2]]
 arch = "x86_64"
-git-tree-sha1 = "da4f316a7703ec4f1d7551c504521a239d71db8c"
+git-tree-sha1 = "1a9d0d79498b762e40a35c87282be780083f5070"
 os = "windows"
 
     [[Blosc2.download]]
-    sha256 = "4ced31b48ff812313e244e6a221a9a7c363da9cae8d2e120777f9eae2771951a"
-    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.800.0+0/Blosc2.v302.800.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "58a6bd74c4b37d3b3d7301f27ad89f2f8d888db9d4819fa68412bd36f7fbf4ca"
+    url = "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.900.100+0/Blosc2.v302.900.100.x86_64-w64-mingw32.tar.gz"
